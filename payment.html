@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOH SHOP | Payment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="brand">
+            <h1 class="logo">GOH <span>SHOP</span></h1>
+            <p>Welcome to GOH SHOP</p>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" type="button">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+            <a href="sellers.html">Sellers</a>
+            <a href="compare.html">Compare</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PAYMENT PAGE -->
+    <main class="payment-page">
+
+        <h2>Choose Your Payment Method</h2>
+
+        <p class="payment-intro">
+            Select a payment method to view account details and attach your payment screenshot.
+        </p>
+
+        <section class="payment-container">
+
+            <form id="paymentForm">
+
+                <h3>Available Payment Methods</h3>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="paymentMethod"
+                        value="Telebirr"
+                        required
+                    >
+                    <span>
+                        <strong>Telebirr</strong>
+                        <small>Mobile payment demonstration</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="paymentMethod"
+                        value="CBE Birr"
+                    >
+                    <span>
+                        <strong>CBE Birr</strong>
+                        <small>Mobile payment demonstration</small>
+                    </span>
+                </label>
+
+                <label class="payment-option">
+                    <input
+                        type="radio"
+                        name="paymentMethod"
+                        value="Bank Transfer"
+                    >
+                    <span>
+                        <strong>Bank Transfer</strong>
+                        <small>Bank payment demonstration</small>
+                    </span>
+                </label>
+
+                <!-- SHOWN WHEN A PAYMENT OPTION IS CLICKED -->
+                <div id="paymentDetailsBox" class="payment-details-box" style="display: none;">
+
+                    <div class="account-info">
+                        <h4>Account Details</h4>
+                        <p><strong>Provider:</strong> <span id="accountProvider"></span></p>
+                        <p><strong>Account / Number:</strong> <span id="accountNumber"></span></p>
+                        <p><strong>Account Name:</strong> <span id="accountHolder"></span></p>
+                    </div>
+
+                    <div id="screenshotBox" class="screenshot-box">
+                        <div class="screenshot-header">
+                            <h4>Payment Screenshot</h4>
+                            <p class="screenshot-help">
+                                Attach a proof-of-payment screenshot image.
+                            </p>
+                        </div>
+
+                        <div class="screenshot-controls">
+                            <label for="paymentScreenshot" class="choose-file-btn">
+                                Choose File
+                            </label>
+                            <span id="screenshotFileName" class="screenshot-file-name">
+                                No file chosen
+                            </span>
+                            <input
+                                type="file"
+                                id="paymentScreenshot"
+                                name="paymentScreenshot"
+                                accept="image/*"
+                                class="screenshot-file-input"
+                            >
+                        </div>
+
+                        <div id="screenshotPreviewBox" class="screenshot-preview-box" style="display: none;">
+                            <img
+                                id="screenshotPreview"
+                                alt="Payment screenshot preview"
+                                class="screenshot-thumb"
+                            >
+                            <button
+                                type="button"
+                                id="removeScreenshotBtn"
+                                class="remove-screenshot-btn"
+                            >
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="payment-notice">
+                    <strong>Demo Payment Notice</strong>
+                    <p>
+                        This is a demonstration payment system.
+                        No real money will be transferred.
+                    </p>
+                </div>
+
+                <div class="payment-total">
+                    <p>Total Amount</p>
+                    <h2 id="paymentTotal">ETB 0</h2>
+                </div>
+
+                <button type="submit" id="payButton">
+                    Confirm Demo Payment
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 GOH SHOP. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="nav.js"></script>
+    <script src="payment.js"></script>
+
+</body>
+</html>

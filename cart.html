@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOH SHOP | Shopping Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+
+    <header class="main-header">
+
+        <div class="brand">
+            <h1 class="logo">GOH <span>SHOP</span></h1>
+            <p>Welcome to GOH SHOP</p>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="product.html">Product</a>
+            <a href="categories.html">Categories</a>
+            <a href="sellers.html">Sellers</a>
+            <a href="compare.html">Compare</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+
+    </header>
+
+
+    <main class="cart-page">
+
+        <section class="cart-section">
+
+            <h2>My Shopping Cart</h2>
+
+            <p>Review your selected products below.</p>
+
+            <!-- CART PRODUCTS -->
+            <div id="cartItems"></div>
+
+            <!-- TOTAL -->
+            <div class="cart-summary">
+
+                <h3>Order Total</h3>
+
+                <h2 id="cartTotal">ETB 0</h2>
+
+                <a href="shop.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+                <button id="checkoutButton"
+                    onclick="window.location.href='checkout.html'">
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <p>© 2026 GOH SHOP. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="nav.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+</html>
